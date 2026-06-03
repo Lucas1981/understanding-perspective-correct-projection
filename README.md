@@ -1,4 +1,6 @@
-# Understanding Perspective Correct projection.
+# Understanding Perspective Correct Projection.
+
+<img width="718" height="703" alt="Screenshot 2026-06-03 at 16 20 09" src="https://github.com/user-attachments/assets/a583e81b-7a3f-4e56-bd35-258f98f91e24" />
 
 So this is to better understand how perspective correct projection works, obtaining the correct z value for a projected point. I've chosen to create a birds-eye view of a scene here on the x, z plane, ignoring y for the moment (just assume y=0 for all the points right here). I used the most simple settings, choosing d=1 and a FOV of 90 degrees so we can just simply perform x_proj = x / z with not too much hussle. The graph just illustrates the projection process, where 0, 0 is the viepoint and everything is projected on the line where z=1.
 

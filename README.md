@@ -17,5 +17,5 @@ z = 1 / z_inv.
 ```
 
 So let's see! Let's get t first, which is (1/3 - 1/6) / (2/3 - 1/6) = 1/3. Okay, that's our t.
-Then for z_inv we can plug the numbers: 1/6 + 1/3 \* (1/3 - 1/6) = 2/9
+Then for z_inv we can plug the numbers: 1/6 + 1/3 \* (1/3 - 1/6) = 2/9.
 Finally, 1 / (2/9) = 4.5. Which is correct!
